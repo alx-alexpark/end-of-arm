@@ -1,0 +1,12 @@
+# macOS
+.DS_Store
+
+# KiCad local state, locks and backups
+*.kicad_prl
+*.lck
+~*
+_autosave-*
+*-backups/
+.history/
+fp-info-cache
+*_missing3Dmodels.txt
